@@ -13,7 +13,6 @@ public class FogToggleClient implements ClientModInitializer {
     public void onInitializeClient() {
         KeyMapping key = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.fogtoggle.toggle",
-                InputConstants.Type.KEYSYM,
                 InputConstants.KEY_H,
                 KeyMapping.Category.MISC));
 
