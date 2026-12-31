@@ -4,15 +4,13 @@
   "version": "${version}",
   "name": "Fog Toggle",
   "description": "Press H to turn fog on or off.",
+  "authors": ["Realf1ip"],
+  "icon": "assets/fogtoggle/icon.png",
   "license": "CC0-1.0",
   "environment": "client",
   "entrypoints": {
-    "client": [
-      "com.example.fogtoggle.FogToggleClient"
-    ],
-    "modmenu": [
-      "com.example.fogtoggle.FogModMenu"
-    ]
+    "client": ["com.example.fogtoggle.FogToggleClient"],
+    "modmenu": ["com.example.fogtoggle.FogModMenu"]
   },
   "depends": {
     "fabricloader": ">=0.19.5",
